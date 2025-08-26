@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Gosford Olympic Pool",
+    "description": "Olympic pool with diving and fitness center"
+  },
+  {
+    "name": "Peninsula Leisure Centre", 
+    "description": "Multi-purpose sports and fitness facility"
+  },
+  {
+    "name": "Lake Haven Recreation Centre",
+    "description": "Family recreation center with indoor/outdoor areas"
+  },
+  {
+    "name": "Melbourne Sports & Aquatic Centre",
+    "description": "World-class sports complex and swimming venue"
+  },
+  {
+    "name": "Fitzroy Pool",
+    "description": "Historic outdoor pool in Melbourne's inner north"
+  }
+]
